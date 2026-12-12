@@ -1,0 +1,110 @@
+{
+  "screens": {
+    "analytics": {
+      "captured_at": "2026-12-12T13:59:33+00:00",
+      "file": "analytics.jpg",
+      "hash": "769b45f20d44771a862ba4d1b4c5aadc6bfcc6aad95ca6a3506388d24a71e26c"
+    },
+    "cause": {
+      "captured_at": "2026-12-12T13:59:33+00:00",
+      "file": "cause.jpg",
+      "hash": "35f6792be81ea2556640fc48ad0c3b8a539255d851042cb6d964def465de8535"
+    },
+    "contact": {
+      "captured_at": "2026-12-12T13:59:33+00:00",
+      "file": "contact.jpg",
+      "hash": "716135e7ba0d524a906c1442bac224118e55e991087e533b2d0a96d59701b7ed"
+    },
+    "dashboard": {
+      "captured_at": "2026-12-12T13:59:33+00:00",
+      "file": "dashboard.jpg",
+      "hash": "b017d2c67b78af547d62b5964817713e3d4721edcea02f5d8e90427b0b83ccfe"
+    },
+    "dashboard-dark": {
+      "captured_at": "2026-12-12T13:59:33+00:00",
+      "file": "dashboard-dark.jpg",
+      "hash": "b017d2c67b78af547d62b5964817713e3d4721edcea02f5d8e90427b0b83ccfe"
+    },
+    "donate": {
+      "captured_at": "2026-12-12T13:59:33+00:00",
+      "file": "donate.jpg",
+      "hash": "149485e6dd6897c0e75422fb7d93347972e68975edd7384ce2365f9e99cd6b8a"
+    },
+    "donations": {
+      "captured_at": "2026-12-12T13:59:33+00:00",
+      "file": "donations.jpg",
+      "hash": "46a75a26405f4e449ec12f9497a9335545cf02af291c705c4268c3e9a252c205"
+    },
+    "email-studio": {
+      "captured_at": "2026-12-12T13:59:33+00:00",
+      "file": "email-studio.jpg",
+      "hash": "211301ff22d71dd8c3180fdb02bd36f70f318a11d7cb27ae691905444df502a1"
+    },
+    "home": {
+      "captured_at": "2026-12-12T13:59:33+00:00",
+      "file": "home.jpg",
+      "hash": "b8e743b08ea5eed1cfe7329d455a70dca7d7f3726088d6846aa027f0674c8b94"
+    },
+    "home-dark": {
+      "captured_at": "2026-12-12T13:59:33+00:00",
+      "file": "home-dark.jpg",
+      "hash": "b8e743b08ea5eed1cfe7329d455a70dca7d7f3726088d6846aa027f0674c8b94"
+    },
+    "journal": {
+      "captured_at": "2026-12-12T13:59:33+00:00",
+      "file": "journal.jpg",
+      "hash": "63197c4d5c3d9e7efac7c7976b6003eca70371edbade49eab6c55d6ddbf9f2a8"
+    },
+    "media": {
+      "captured_at": "2026-12-12T13:59:33+00:00",
+      "file": "media.jpg",
+      "hash": "0a3882fbb13de15107c7494a92d4ad38d05b1b3fa86f7ad49a34557d838b8f56"
+    },
+    "pages": {
+      "captured_at": "2026-12-12T13:59:33+00:00",
+      "file": "pages.jpg",
+      "hash": "30cefd4ff6bebf79675be983bcdefba67d8cbd72774f8494cb594ee5c259c936"
+    },
+    "products": {
+      "captured_at": "2026-12-12T13:59:33+00:00",
+      "file": "products.jpg",
+      "hash": "46a75a26405f4e449ec12f9497a9335545cf02af291c705c4268c3e9a252c205"
+    },
+    "services": {
+      "captured_at": "2026-12-12T13:59:33+00:00",
+      "file": "services.jpg",
+      "hash": "3ba22be90cb49d2fe847739435e4ea23fc0c7d40a0974eb78e885d7c41902c26"
+    },
+    "settings-payments": {
+      "captured_at": "2026-12-12T13:59:33+00:00",
+      "file": "settings-payments.jpg",
+      "hash": "7494530224ec8751cd13717de97961dd865209c821b808b75bc7d03a85e352b0"
+    },
+    "settings-theme": {
+      "captured_at": "2026-12-12T13:59:33+00:00",
+      "file": "settings-theme.jpg",
+      "hash": "7494530224ec8751cd13717de97961dd865209c821b808b75bc7d03a85e352b0"
+    },
+    "shop": {
+      "captured_at": "2026-12-12T13:59:33+00:00",
+      "file": "shop.jpg",
+      "hash": "c0f1ee575d1ced3268e49e7af88ca80ab21151d9e8096a614ed13712308c8d0d"
+    },
+    "studio": {
+      "captured_at": "2026-12-12T13:59:33+00:00",
+      "file": "studio.jpg",
+      "hash": "79012a186e3d7645b8e8d3a55b7a4268c563438dc0ab40202c574957d424df03"
+    },
+    "support": {
+      "captured_at": "2026-12-12T13:59:33+00:00",
+      "file": "support.jpg",
+      "hash": "5f29d2b3c9766d276267d0ca65657e218e71c561f7436d79d67881ed153fb0bb"
+    },
+    "workspace": {
+      "captured_at": "2026-12-12T13:59:33+00:00",
+      "file": "workspace.jpg",
+      "hash": "62ed93c10576436eb4ea5035210b4fd24d4de22707f55963671ed84f627152a4"
+    }
+  },
+  "updated_at": "2026-12-12T13:59:33+00:00"
+}
