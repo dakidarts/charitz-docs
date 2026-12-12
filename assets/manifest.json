@@ -1,110 +1,110 @@
 {
   "screens": {
     "analytics": {
-      "captured_at": "2026-12-12T15:46:23+00:00",
+      "captured_at": "2026-12-12T19:02:26+00:00",
       "file": "analytics.jpg",
-      "hash": "ab0e0a1974914cbd1554345f6bf40c349c76f94a61899c612c8529798293f480"
+      "hash": "3ac6b99b6d512b538595289ec7d6fbb9b7e88504249dbec12a209923d80a0d76"
     },
     "cause": {
-      "captured_at": "2026-12-12T15:46:23+00:00",
+      "captured_at": "2026-12-12T19:02:26+00:00",
       "file": "cause.jpg",
-      "hash": "51639775a041cb35f7fe4a0c17d9bd328b44069305f8827425d496085219f7f0"
+      "hash": "50825a6a76bead860b68b136ccfa1427cf341f6fd04540a53789677e309a689c"
     },
     "contact": {
-      "captured_at": "2026-12-12T15:46:23+00:00",
+      "captured_at": "2026-12-12T19:02:26+00:00",
       "file": "contact.jpg",
-      "hash": "62c1f0e6eb6369b66a8d263553cfc429bc4276b8412dfdd08062891cc0490e8a"
+      "hash": "275d6fdbd32767fa38ae39488d68dbe752c6d85475ca5a4894e358fddc58e563"
     },
     "dashboard": {
-      "captured_at": "2026-12-12T15:46:23+00:00",
+      "captured_at": "2026-12-12T19:02:26+00:00",
       "file": "dashboard.jpg",
-      "hash": "8a2194db3d10384658a7f2b3d7363ed3c1887a699019c5de86c4745efb952014"
+      "hash": "1fdc3cb031c960f73e29f9078a85cf502c2133b58e25c553ae45225ba8a1f8aa"
     },
     "dashboard-dark": {
-      "captured_at": "2026-12-12T15:46:23+00:00",
+      "captured_at": "2026-12-12T19:02:26+00:00",
       "file": "dashboard-dark.jpg",
-      "hash": "8a2194db3d10384658a7f2b3d7363ed3c1887a699019c5de86c4745efb952014"
+      "hash": "1fdc3cb031c960f73e29f9078a85cf502c2133b58e25c553ae45225ba8a1f8aa"
     },
     "donate": {
-      "captured_at": "2026-12-12T15:46:23+00:00",
+      "captured_at": "2026-12-12T19:02:26+00:00",
       "file": "donate.jpg",
-      "hash": "a0e05de0c8fe0895e5fc52bc258e6a8c632ed1a496c7e2f1acf24ca17411aeff"
+      "hash": "cca02ae7e1539a812fbfdc4f2719d68a570f4d22dab254661600f048cf29354c"
     },
     "donations": {
-      "captured_at": "2026-12-12T15:46:23+00:00",
+      "captured_at": "2026-12-12T19:02:26+00:00",
       "file": "donations.jpg",
-      "hash": "22e0257157e0e7274d4ef1ac099c14a41e9a49d7b4d147be4d99771dfdd9767f"
+      "hash": "3a511633ce721f86269606a72f8c7a1329442a782e2c8748d8cdc9e54683bf97"
     },
     "email-studio": {
-      "captured_at": "2026-12-12T15:46:23+00:00",
+      "captured_at": "2026-12-12T19:02:26+00:00",
       "file": "email-studio.jpg",
-      "hash": "2b95f5c8d02771f483d71ceeab19454bb3f8d6293529fe80f67bd51c75d46019"
+      "hash": "f1c5c96ddba4cd4a490c1603248f19d41834fd5613a976142ea8dd2fa9a24382"
     },
     "home": {
-      "captured_at": "2026-12-12T15:46:23+00:00",
+      "captured_at": "2026-12-12T19:02:26+00:00",
       "file": "home.jpg",
-      "hash": "afe98ea0b93cbc200d07bda67b9a1a49968e0f2592f38cb52c3426b06e409a0e"
+      "hash": "107fc382e3bd8d0c0baf0cc2229fc57b2f90f3e494a0a1ea0183787a62b379dd"
     },
     "home-dark": {
-      "captured_at": "2026-12-12T15:46:23+00:00",
+      "captured_at": "2026-12-12T19:02:26+00:00",
       "file": "home-dark.jpg",
-      "hash": "afe98ea0b93cbc200d07bda67b9a1a49968e0f2592f38cb52c3426b06e409a0e"
+      "hash": "107fc382e3bd8d0c0baf0cc2229fc57b2f90f3e494a0a1ea0183787a62b379dd"
     },
     "journal": {
-      "captured_at": "2026-12-12T15:46:23+00:00",
+      "captured_at": "2026-12-12T19:02:26+00:00",
       "file": "journal.jpg",
-      "hash": "68bbfcd7dfc64d951de16f537c731ebc418f2e5a07a2d9ef4c437c3f373cf227"
+      "hash": "1cc3a22810726c65d3b270f043161d57fb6ee449c066e0c8d422a1e1b6dbbb62"
     },
     "media": {
-      "captured_at": "2026-12-12T15:46:23+00:00",
+      "captured_at": "2026-12-12T19:02:26+00:00",
       "file": "media.jpg",
-      "hash": "01ae69c24b381043bfc5aae1a0b7e30a2f7c72c97d8d074ce3642d946a5adf6d"
+      "hash": "68feb44985137423d7fb0a234876df3267c899e584a66268df75a7c0413aa827"
     },
     "pages": {
-      "captured_at": "2026-12-12T15:46:23+00:00",
+      "captured_at": "2026-12-12T19:02:26+00:00",
       "file": "pages.jpg",
-      "hash": "28bd0d6a8d97ac4923c7d57e25e1d59509cae2838589bef745315a80590b5153"
+      "hash": "1552f819a35ad1ebc354ca12616d6d6f4935336ccdd23c3e7014fe6acef9f66a"
     },
     "products": {
-      "captured_at": "2026-12-12T15:46:23+00:00",
+      "captured_at": "2026-12-12T19:02:26+00:00",
       "file": "products.jpg",
-      "hash": "22e0257157e0e7274d4ef1ac099c14a41e9a49d7b4d147be4d99771dfdd9767f"
+      "hash": "3a511633ce721f86269606a72f8c7a1329442a782e2c8748d8cdc9e54683bf97"
     },
     "services": {
-      "captured_at": "2026-12-12T15:46:23+00:00",
+      "captured_at": "2026-12-12T19:02:26+00:00",
       "file": "services.jpg",
-      "hash": "525f657233b49aba2aa205582ba4ef585bf7b907b3698e13e6263722c6bf5646"
+      "hash": "00cd12f1c2bb790b053a13e7acb2fed25e0d266f21aaf38b25ecf1f1bc1f3416"
     },
     "settings-payments": {
-      "captured_at": "2026-12-12T15:46:23+00:00",
+      "captured_at": "2026-12-12T19:02:26+00:00",
       "file": "settings-payments.jpg",
-      "hash": "66a6d02e3a511c7f14292dc12ab9fe5dead42bac62bd8a276148f0ff9299015e"
+      "hash": "656723b3a2342e42efc6fd93f6d5f24ad9d3f85e150a18a9b08ce41a43d7827a"
     },
     "settings-theme": {
-      "captured_at": "2026-12-12T15:46:23+00:00",
+      "captured_at": "2026-12-12T19:02:26+00:00",
       "file": "settings-theme.jpg",
-      "hash": "66a6d02e3a511c7f14292dc12ab9fe5dead42bac62bd8a276148f0ff9299015e"
+      "hash": "656723b3a2342e42efc6fd93f6d5f24ad9d3f85e150a18a9b08ce41a43d7827a"
     },
     "shop": {
-      "captured_at": "2026-12-12T15:46:23+00:00",
+      "captured_at": "2026-12-12T19:02:26+00:00",
       "file": "shop.jpg",
-      "hash": "3db5a8196fc1318d1c7d446a3f77f7e106d65572f9809510aa927c176fb9ad25"
+      "hash": "29abc2e7b675e5cfc8f41544af38af3713d057d01d2b991f7dc322c80cc4a317"
     },
     "studio": {
-      "captured_at": "2026-12-12T15:46:23+00:00",
+      "captured_at": "2026-12-12T19:02:26+00:00",
       "file": "studio.jpg",
-      "hash": "0555b7eb5e5fa43f14d5a7b69ee9555c57e284809582f01e58dc3b31ce090c68"
+      "hash": "97f779f20a5f0466ea44c97aeaa7b60ce1875cac8dba2e60411ab2190f53bad1"
     },
     "support": {
-      "captured_at": "2026-12-12T15:46:23+00:00",
+      "captured_at": "2026-12-12T19:02:26+00:00",
       "file": "support.jpg",
-      "hash": "86e7fca7c8fb89c7407bb66d10233f776a1187aca821682fd0a10986280f6dba"
+      "hash": "ec0fd80b1e72f672b1a8b42e27439a4bf03e471c4df073a55c06186201b6993c"
     },
     "workspace": {
-      "captured_at": "2026-12-12T15:46:23+00:00",
+      "captured_at": "2026-12-12T19:02:26+00:00",
       "file": "workspace.jpg",
-      "hash": "684a554e38521620cbfa0e2ae7b791c950e73f3534529e0ac3aac626be286379"
+      "hash": "6d0f973d4ee06dd4f4230272cca60cf65048829190e0ffcb4e6f177c96280f1c"
     }
   },
-  "updated_at": "2026-12-12T15:46:23+00:00"
+  "updated_at": "2026-12-12T19:02:26+00:00"
 }
