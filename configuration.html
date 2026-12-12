@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Configuration - Charitz</title>
+<meta name="description" content="Environment variables, brand settings, theme tokens, menus and media storage.">
+<link rel="canonical" href="https://charitz.dakidarts.com/configuration.html">
+<meta property="og:title" content="Configuration - Charitz">
+<meta property="og:description" content="Environment variables, brand settings, theme tokens, menus and media storage.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://charitz.dakidarts.com/configuration.html">
+<meta property="og:image" content="https://charitz.dakidarts.com/assets/dashboard.jpg">
+<meta name="theme-color" content="#1F7A4D">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link href="assets/docs.css" rel="stylesheet">
+<script>
+  (function () {
+    try {
+      var saved = localStorage.getItem("charitz-docs-theme");
+      var theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body>
+<a class="skip-link" href="#docsMain">Skip to content</a>
+<header class="topbar">
+  <div class="container">
+    <a class="brand" href="index.html"><img src="assets/logo-mark.svg" alt="">Charitz <span class="tag">Docs</span></a>
+    <span class="topbar-spacer"></span>
+    <div class="topbar-links">
+      <a class="topbar-link" href="features.html">Features</a>
+      <a class="topbar-link" href="content-studio.html">Studio</a>
+      <a class="topbar-link" href="installation.html">Install</a>
+    </div>
+    <button class="search-btn" type="button" data-search-open aria-label="Search documentation"><i class="bi bi-search"></i><span>Search</span><kbd>⌘K</kbd></button>
+    <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle theme"><i class="bi bi-moon-stars"></i></button>
+    <a class="btn-docs btn-line d-none d-sm-inline-flex" href="https://demo-charitz.dakidarts.com" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i> Demo</a>
+    <a class="btn-docs btn-brand" href="https://dakidarts.com" target="_blank" rel="noopener">Buy Charitz</a>
+  </div>
+</header>
+<div class="docs-shell">
+  <aside class="docs-sidebar" id="docsSidebar">
+  <div class="side-group"><div class="side-title">Start here</div><a class="side-link " href="index.html">Overview</a><a class="side-link " href="features.html">Features</a><a class="side-link " href="installation.html">Installation</a><a class="side-link active" href="configuration.html">Configuration</a></div><div class="side-group"><div class="side-title">Build</div><a class="side-link " href="content-studio.html">Content Studio</a><a class="side-link " href="blocks.html">Blocks</a><a class="side-link " href="dashboard.html">Dashboard</a><a class="side-link " href="commerce.html">Commerce</a><a class="side-link " href="donations.html">Donations</a><a class="side-link " href="email-studio.html">Email studio</a><a class="side-link " href="services.html">Services</a></div><div class="side-group"><div class="side-title">Operate</div><a class="side-link " href="i18n.html">Languages</a><a class="side-link " href="deployment.html">Deployment</a><a class="side-link " href="licensing.html">Licensing</a><a class="side-link " href="distribution.html">Distributions</a><a class="side-link " href="testing.html">Testing</a></div><div class="side-group"><div class="side-title">Reference</div><a class="side-link " href="reference.html">Reference</a></div>
+  <div class="side-card">
+    <div class="edition">Buyer documentation</div>
+    <div class="version">Charitz v1.0.0</div>
+    <p>Everything you need to run, brand and extend your own charity platform.</p>
+    <a class="btn-docs btn-brand" style="width:100%" href="https://demo-charitz.dakidarts.com" target="_blank" rel="noopener">Open the demo</a>
+  </div>
+</aside>
+  <div class="docs-main"><main class="docs-content" id="docsMain">
+<span class="docs-eyebrow"><i class="bi bi-sliders"></i> Start here</span>
+<h1>Configuration</h1>
+<p class="docs-lead">Buyer-specific values are environment variables; brand and theme values are database settings. Nothing is hardcoded.</p>
+
+<h2 id="env">Environment variables</h2>
+<div class="table-wrap"><table class="docs"><thead><tr><th>Key</th><th>Purpose</th></tr></thead><tbody><tr><td><code>DJANGO_SECRET_KEY</code></td><td>Session, CSRF and encryption derivation</td></tr><tr><td><code>DJANGO_DEBUG</code></td><td>Never true in production</td></tr><tr><td><code>DJANGO_ALLOWED_HOSTS</code></td><td>Comma-separated hostnames</td></tr><tr><td><code>DJANGO_CSRF_TRUSTED_ORIGINS</code></td><td>Full https origins</td></tr><tr><td><code>SITE_URL</code></td><td>Canonical base for links, sitemap and emails</td></tr><tr><td><code>SITE_NAME</code></td><td>Default brand name</td></tr><tr><td><code>DATABASE_URL</code></td><td>sqlite:///db.sqlite3 or postgres://user:pass@host/db</td></tr><tr><td><code>CHARITZ_DISTRIBUTION</code></td><td>dakidarts, codester or demo</td></tr><tr><td><code>DAKID_LICENSE_KEY</code></td><td>License key for the Dakid Arts edition</td></tr><tr><td><code>STRIPE_* / PAYPAL_* / FLUTTERWAVE_*</code></td><td>Payment credentials (or edit them in Settings → Payments)</td></tr><tr><td><code>AWS_STORAGE_BUCKET_NAME</code></td><td>Switch media to S3</td></tr><tr><td><code>AWS_CLOUDFRONT_DOMAIN</code></td><td>Public CDN domain for media</td></tr></tbody></table></div>
+
+<h2 id="brand">Brand settings</h2>
+<p>Sign in and open <strong>Settings</strong>. Every tab saves independently:</p>
+<div class="table-wrap"><table class="docs"><thead><tr><th>Tab</th><th>Controls</th></tr></thead><tbody><tr><td>Identity</td><td>Site name, tagline, legal name, logo, mark, favicon, OG image, meta defaults</td></tr><tr><td>Contact</td><td>Email, support email, phone, WhatsApp, address, hours</td></tr><tr><td>Social</td><td>Facebook, X, Instagram, LinkedIn, YouTube, GitHub, TikTok, Pinterest</td></tr><tr><td>Theme</td><td>Light/dark tokens, fonts, font URL, radius, base size, accent, custom CSS</td></tr><tr><td>Locale</td><td>Default language, timezone, currency</td></tr><tr><td>Features</td><td>Donations, shop, newsletter, comments + feature switches</td></tr><tr><td>SEO</td><td>Analytics id, Search Console verification</td></tr><tr><td>Maintenance</td><td>Maintenance mode and message, announcement, footer note</td></tr><tr><td>Payments</td><td>Stripe, PayPal, Flutterwave keys and modes</td></tr><tr><td>Email</td><td>SMTP or API providers for the Email Studio</td></tr><tr><td>Sign-in</td><td>Which OAuth providers are configured</td></tr><tr><td>Distribution</td><td>Edition, demo mode and license enforcement status</td></tr></tbody></table></div>
+
+<h2 id="theme">Theme tokens</h2>
+<p>The theme editor accepts flat custom properties or nested groups:</p>
+<pre><code>{
+  &quot;--brand&quot;: &quot;#1F7A4D&quot;,
+  &quot;brand&quot;: { &quot;--brand-soft&quot;: &quot;#E3F1E8&quot; },
+  &quot;surface&quot;: { &quot;--bg&quot;: &quot;#F7F5EF&quot; }
+}</code></pre>
+<p>Light tokens render on <code>:root</code>; dark tokens under <code>[data-theme="dark"]</code>. The public design system already defines every token, so overriding a few is enough to rebrand.</p>
+
+<h2 id="menus">Menus</h2>
+<p>Header and footer menus are database rows (<code>Menu</code> / <code>MenuItem</code>) with nesting, icons, descriptions, badges and visibility. The navbar falls back to sensible links when no menu exists.</p>
+
+<h2 id="storage">Media storage</h2>
+<p>Local filesystem by default. Set <code>AWS_STORAGE_BUCKET_NAME</code>, region and credentials to switch to S3; set <code>AWS_CLOUDFRONT_DOMAIN</code> for the public CDN URL. No code changes.</p>
+</main></div>
+</div><footer class="docs-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/logo-mark.svg" alt="">Charitz</a>
+        <p style="font-size:.8rem;color:var(--muted);max-width:34ch;margin-top:10px">A donor-first charity platform: dynamic brand, block CMS, commerce, donations and email - built to be owned.</p>
+        <p style="font-size:.72rem;color:var(--muted)">Docs v1.0.0 · English</p>
+      </div>
+      <div><h4>Product</h4><a href="features.html">Features</a><a href="content-studio.html">Content Studio</a><a href="blocks.html">Blocks</a><a href="dashboard.html">Dashboard</a></div>
+      <div><h4>Set up</h4><a href="installation.html">Installation</a><a href="configuration.html">Configuration</a><a href="deployment.html">Deployment</a><a href="i18n.html">Languages</a></div>
+      <div><h4>More</h4><a href="licensing.html">Licensing</a><a href="distribution.html">Distributions</a><a href="testing.html">Testing</a><a href="https://demo-charitz.dakidarts.com" target="_blank" rel="noopener">Live demo</a></div>
+    </div>
+    <div class="footer-bottom"><span>&copy; 2026 Dakid Arts. Charitz is a Dakid Arts product.</span><span>Documentation for buyers · <a href="https://charitz.dakidarts.com">charitz.dakidarts.com</a></span></div>
+  </div>
+</footer><div class="search-modal" id="searchModal" hidden role="dialog" aria-modal="true" aria-label="Search documentation">
+  <div class="search-panel">
+    <div class="search-input-wrap"><i class="bi bi-search"></i><input id="searchInput" type="search" placeholder="Search the documentation..." autocomplete="off" aria-label="Search"><button class="icon-btn" type="button" data-search-close aria-label="Close"><i class="bi bi-x-lg"></i></button></div>
+    <div class="search-results" id="searchResults"></div>
+    <div class="search-foot"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate</span><span><kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+  </div>
+</div><div class="lightbox" id="shotLightbox" hidden role="dialog" aria-modal="true" aria-label="Screenshot preview">
+  <button class="lightbox-close" type="button" data-lightbox-close aria-label="Close preview"><i class="bi bi-x-lg"></i></button>
+  <img id="shotLightboxImg" src="" alt="">
+  <div class="lightbox-cap" id="shotLightboxCap"></div>
+</div><script src="assets/docs.js"></script>
+</body>
+</html>

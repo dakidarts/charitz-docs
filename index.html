@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Charitz Documentation - a charity platform you own</title>
+<meta name="description" content="Charitz documentation: a donor-first charity platform with a block CMS, Content Studio, commerce, donations, email and six languages.">
+<link rel="canonical" href="https://charitz.dakidarts.com/">
+<meta property="og:title" content="Charitz Documentation - a charity platform you own">
+<meta property="og:description" content="Charitz documentation: a donor-first charity platform with a block CMS, Content Studio, commerce, donations, email and six languages.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://charitz.dakidarts.com/">
+<meta property="og:image" content="https://charitz.dakidarts.com/assets/dashboard.jpg">
+<meta name="theme-color" content="#1F7A4D">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link href="assets/docs.css" rel="stylesheet">
+<script>
+  (function () {
+    try {
+      var saved = localStorage.getItem("charitz-docs-theme");
+      var theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body>
+<a class="skip-link" href="#docsMain">Skip to content</a>
+<header class="topbar">
+  <div class="container">
+    <a class="brand" href="index.html"><img src="assets/logo-mark.svg" alt="">Charitz <span class="tag">Docs</span></a>
+    <span class="topbar-spacer"></span>
+    <div class="topbar-links">
+      <a class="topbar-link" href="features.html">Features</a>
+      <a class="topbar-link" href="content-studio.html">Studio</a>
+      <a class="topbar-link" href="installation.html">Install</a>
+    </div>
+    <button class="search-btn" type="button" data-search-open aria-label="Search documentation"><i class="bi bi-search"></i><span>Search</span><kbd>⌘K</kbd></button>
+    <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle theme"><i class="bi bi-moon-stars"></i></button>
+    <a class="btn-docs btn-line d-none d-sm-inline-flex" href="https://demo-charitz.dakidarts.com" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i> Demo</a>
+    <a class="btn-docs btn-brand" href="https://dakidarts.com" target="_blank" rel="noopener">Buy Charitz</a>
+  </div>
+</header>
+
+<section class="landing-hero">
+  <div class="container">
+    <div>
+      <span class="eyebrow-docs"><i class="bi bi-stars"></i> Charity platform · v1.0.0</span>
+      <h1 class="hero-title">A charity site that <em>owns its story</em>.</h1>
+      <p class="hero-lead">Charitz is a donor-first platform with a block CMS, a three-pane Content Studio, commerce, donations, email and a brand you can change without touching code. Built for real organisations, sold as source.</p>
+      <div class="hero-actions">
+        <a class="btn-docs btn-brand btn-lg-docs" href="installation.html"><i class="bi bi-download"></i> Install it</a>
+        <a class="btn-docs btn-line btn-lg-docs" href="https://demo-charitz.dakidarts.com" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i> Open the demo</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><div class="v">38</div><div class="l">Reusable sections</div></div>
+        <div class="hero-stat"><div class="v">6</div><div class="l">Languages</div></div>
+        <div class="hero-stat"><div class="v">3</div><div class="l">Payment providers</div></div>
+        <div class="hero-stat"><div class="v">100%</div><div class="l">Source included</div></div>
+      </div>
+      <div class="hero-note"><i class="bi bi-shield-check"></i> Django 6 · PostgreSQL or SQLite · no vendor lock-in</div>
+    </div>
+    <div class="hero-visual">
+      <figure class="shot">
+  <button type="button" data-shot="assets/dashboard.jpg" data-shot-alt="The Space dashboard: donations, orders, traffic and activity at a glance." data-shot-cap="The Space dashboard: donations, orders, traffic and activity at a glance." aria-label="Open screenshot: The Space dashboard: donations, orders, traffic and activity at a glance.">
+    <img src="assets/dashboard.jpg" alt="The Space dashboard: donations, orders, traffic and activity at a glance." loading="lazy" width="1440" height="1000">
+  </button>
+  <figcaption class="cap"><span><i class="bi bi-camera"></i>The Space dashboard: donations, orders, traffic and activity at a glance.</span><span>dashboard.jpg</span></figcaption>
+</figure>
+      <figure class="shot">
+  <button type="button" data-shot="assets/studio.jpg" data-shot-alt="Content Studio - sections, live preview and schema-driven settings." data-shot-cap="Content Studio - sections, live preview and schema-driven settings." aria-label="Open screenshot: Content Studio - sections, live preview and schema-driven settings.">
+    <img src="assets/studio.jpg" alt="Content Studio - sections, live preview and schema-driven settings." loading="lazy" width="1440" height="1000">
+  </button>
+  <figcaption class="cap"><span><i class="bi bi-camera"></i>Content Studio - sections, live preview and schema-driven settings.</span><span>studio.jpg</span></figcaption>
+</figure>
+    </div>
+  </div>
+</section>
+
+<div class="container">
+  <section class="landing-section">
+    <div class="section-head-docs">
+      <span class="eyebrow-docs"><i class="bi bi-grid-fill" style="font-size:.6rem"></i> Everything included</span>
+      <h2>One codebase for the whole charity.</h2>
+      <p>Not a brochure with a form. The public site, the donor flow, the shop, the inbox and the CMS are one product.</p>
+    </div>
+    <div class="feature-grid">
+      <div class="feature-card"><div class="ic"><i class="bi bi-magic"></i></div><h3>Content Studio</h3><p>A Shopify-style editor: sections on the left, live preview in the middle, settings on the right, publish on top.</p></div>
+      <div class="feature-card"><div class="ic"><i class="bi bi-palette"></i></div><h3>Dynamic brand</h3><p>Name, logo, colours, fonts, contact details and social handles live in settings - not in templates.</p></div>
+      <div class="feature-card"><div class="ic"><i class="bi bi-heart-arrow"></i></div><h3>Donations</h3><p>Campaign pages, one-time or monthly giving, Stripe, PayPal and Flutterwave with signed webhooks.</p></div>
+      <div class="feature-card"><div class="ic"><i class="bi bi-bag-check"></i></div><h3>Shop</h3><p>Products, categories, tags, carts, checkout, orders and stock, wired to the same payment layer.</p></div>
+      <div class="feature-card"><div class="ic"><i class="bi bi-envelope-paper"></i></div><h3>Email studio</h3><p>Lists, subscribers, templates, campaigns, delivery and open/click tracking.</p></div>
+      <div class="feature-card"><div class="ic"><i class="bi bi-kanban"></i></div><h3>Service workspace</h3><p>Requests, milestones, proposals, hiring, engagements and client messages in one pipeline.</p></div>
+      <div class="feature-card"><div class="ic"><i class="bi bi-globe2"></i></div><h3>Six languages</h3><p>English, French, Spanish, German, Portuguese and Arabic - with a true RTL layout.</p></div>
+      <div class="feature-card"><div class="ic"><i class="bi bi-images"></i></div><h3>Media library</h3><p>Folders, alt text, WebP renditions, usage counts and S3/CloudFront when you need a CDN.</p></div>
+      <div class="feature-card"><div class="ic"><i class="bi bi-graph-up"></i></div><h3>Analytics</h3><p>Privacy-friendly page views, referrers, search intent, donation totals and daily rollups.</p></div>
+    </div>
+  </section>
+
+  <section class="landing-section">
+    <div class="split-docs">
+      <div>
+        <span class="eyebrow-docs"><i class="bi bi-magic"></i> The Content Studio</span>
+        <h2>Edit the page, not a form.</h2>
+        <p style="color:var(--muted)">The Studio is the same idea as a theme editor, rebuilt for Django: reorder sections by dragging, hide or duplicate them, then edit fields in a right rail that is generated from the block schema. Autosave keeps a draft; Publish captures a revision you can restore.</p>
+        <ul class="check-list"><li><i class="bi bi-check-circle-fill"></i><span>Left rail: sections, library, presets and visibility</span></li><li><i class="bi bi-check-circle-fill"></i><span>Centre: desktop, tablet and mobile preview with click-to-select</span></li><li><i class="bi bi-check-circle-fill"></i><span>Right rail: grouped fields, rich text, repeaters and media pickers</span></li><li><i class="bi bi-check-circle-fill"></i><span>Top bar: undo/redo, save state, page settings, history and publish</span></li><li><i class="bi bi-check-circle-fill"></i><span>Optimistic concurrency: a stale tab gets a 409, never a silent overwrite</span></li></ul>
+        <a class="btn-docs btn-line" href="content-studio.html">Explore the Studio <i class="bi bi-arrow-right"></i></a>
+      </div>
+      <div class="visual"><figure class="shot">
+  <button type="button" data-shot="assets/studio.jpg" data-shot-alt="Studio: the section list, the live preview and the generated inspector." data-shot-cap="Studio: the section list, the live preview and the generated inspector." aria-label="Open screenshot: Studio: the section list, the live preview and the generated inspector.">
+    <img src="assets/studio.jpg" alt="Studio: the section list, the live preview and the generated inspector." loading="lazy" width="1440" height="1000">
+  </button>
+  <figcaption class="cap"><span><i class="bi bi-camera"></i>Studio: the section list, the live preview and the generated inspector.</span><span>studio.jpg</span></figcaption>
+</figure></div>
+    </div>
+  </section>
+
+  <section class="landing-section">
+    <div class="split-docs reverse">
+      <div>
+        <span class="eyebrow-docs"><i class="bi bi-palette"></i> Your brand, not ours</span>
+        <h2>Change everything from one place.</h2>
+        <p style="color:var(--muted)">Site name, tagline, logo, favicon, contact details, social profiles, currency, timezone, colours, fonts and custom CSS are stored as settings. A buyer can rebrand the whole product from the dashboard and watch it update live - templates never hardcode a brand.</p>
+        <ul class="check-list"><li><i class="bi bi-check-circle-fill"></i><span>Light and dark token sets</span></li><li><i class="bi bi-check-circle-fill"></i><span>Fonts via a configurable import URL</span></li><li><i class="bi bi-check-circle-fill"></i><span>Menus for header and footer</span></li><li><i class="bi bi-check-circle-fill"></i><span>SEO title, description and OG image</span></li><li><i class="bi bi-check-circle-fill"></i><span>Feature switches for shop, donations, newsletter and comments</span></li></ul>
+        <a class="btn-docs btn-line" href="configuration.html">Configuration guide <i class="bi bi-arrow-right"></i></a>
+      </div>
+      <div class="visual"><figure class="shot">
+  <button type="button" data-shot="assets/settings-theme.jpg" data-shot-alt="Settings → Theme: fonts, radius, token JSON and custom CSS." data-shot-cap="Settings → Theme: fonts, radius, token JSON and custom CSS." aria-label="Open screenshot: Settings → Theme: fonts, radius, token JSON and custom CSS.">
+    <img src="assets/settings-theme.jpg" alt="Settings → Theme: fonts, radius, token JSON and custom CSS." loading="lazy" width="1440" height="1000">
+  </button>
+  <figcaption class="cap"><span><i class="bi bi-camera"></i>Settings → Theme: fonts, radius, token JSON and custom CSS.</span><span>settings-theme.jpg</span></figcaption>
+</figure></div>
+    </div>
+  </section>
+
+  <section class="landing-section">
+    <div class="section-head-docs">
+      <span class="eyebrow-docs"><i class="bi bi-box-seam"></i> Three editions</span>
+      <h2>Buy it once, run it your way.</h2>
+      <p>Every edition is the same product; only the licensing behaviour changes.</p>
+    </div>
+    <div class="edition-grid">
+      <div class="edition-card featured">
+        <span class="k">For direct buyers</span><h3>Dakid Arts</h3>
+        <p>Bought on dakidarts.com. Enforces the Dakid Arts license hub: activate your key, keep an offline lease, and get updates.</p>
+        <a class="btn-docs btn-brand" href="licensing.html">Licensing details</a>
+      </div>
+      <div class="edition-card">
+        <span class="k">Marketplace</span><h3>Codester</h3>
+        <p>The marketplace license applies. No Dakid Arts hub, no license middleware, no keys in the archive.</p>
+        <a class="btn-docs btn-line" href="distribution.html">Distribution details</a>
+      </div>
+      <div class="edition-card">
+        <span class="k">Preview</span><h3>Demo</h3>
+        <p>Read-only, deployed by Dakid Arts at demo-charitz.dakidarts.com. Browse every surface; writes are disabled.</p>
+        <a class="btn-docs btn-line" href="https://demo-charitz.dakidarts.com" target="_blank" rel="noopener">Open demo</a>
+      </div>
+    </div>
+    <div class="cta-band">
+      <div><h2>Start with the demo. Ship with the source.</h2><p>Browse the live demo, read the install guide, and make it yours.</p></div>
+      <div class="d-flex gap-2"><a class="btn-docs btn-brand btn-lg-docs" href="installation.html">Installation guide</a><a class="btn-docs btn-line btn-lg-docs" style="color:#fff;border-color:rgba(255,255,255,.35)" href="https://dakidarts.com" target="_blank" rel="noopener">Buy Charitz</a></div>
+    </div>
+  </section>
+</div><footer class="docs-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/logo-mark.svg" alt="">Charitz</a>
+        <p style="font-size:.8rem;color:var(--muted);max-width:34ch;margin-top:10px">A donor-first charity platform: dynamic brand, block CMS, commerce, donations and email - built to be owned.</p>
+        <p style="font-size:.72rem;color:var(--muted)">Docs v1.0.0 · English</p>
+      </div>
+      <div><h4>Product</h4><a href="features.html">Features</a><a href="content-studio.html">Content Studio</a><a href="blocks.html">Blocks</a><a href="dashboard.html">Dashboard</a></div>
+      <div><h4>Set up</h4><a href="installation.html">Installation</a><a href="configuration.html">Configuration</a><a href="deployment.html">Deployment</a><a href="i18n.html">Languages</a></div>
+      <div><h4>More</h4><a href="licensing.html">Licensing</a><a href="distribution.html">Distributions</a><a href="testing.html">Testing</a><a href="https://demo-charitz.dakidarts.com" target="_blank" rel="noopener">Live demo</a></div>
+    </div>
+    <div class="footer-bottom"><span>&copy; 2026 Dakid Arts. Charitz is a Dakid Arts product.</span><span>Documentation for buyers · <a href="https://charitz.dakidarts.com">charitz.dakidarts.com</a></span></div>
+  </div>
+</footer><div class="search-modal" id="searchModal" hidden role="dialog" aria-modal="true" aria-label="Search documentation">
+  <div class="search-panel">
+    <div class="search-input-wrap"><i class="bi bi-search"></i><input id="searchInput" type="search" placeholder="Search the documentation..." autocomplete="off" aria-label="Search"><button class="icon-btn" type="button" data-search-close aria-label="Close"><i class="bi bi-x-lg"></i></button></div>
+    <div class="search-results" id="searchResults"></div>
+    <div class="search-foot"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate</span><span><kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+  </div>
+</div><div class="lightbox" id="shotLightbox" hidden role="dialog" aria-modal="true" aria-label="Screenshot preview">
+  <button class="lightbox-close" type="button" data-lightbox-close aria-label="Close preview"><i class="bi bi-x-lg"></i></button>
+  <img id="shotLightboxImg" src="" alt="">
+  <div class="lightbox-cap" id="shotLightboxCap"></div>
+</div><script src="assets/docs.js"></script>
+</body>
+</html>

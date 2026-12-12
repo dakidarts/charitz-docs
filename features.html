@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Features - Charitz</title>
+<meta name="description" content="Everything Charitz includes: Content Studio, 38 blocks, dynamic branding, commerce, donations, email, services, analytics and more.">
+<link rel="canonical" href="https://charitz.dakidarts.com/features.html">
+<meta property="og:title" content="Features - Charitz">
+<meta property="og:description" content="Everything Charitz includes: Content Studio, 38 blocks, dynamic branding, commerce, donations, email, services, analytics and more.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://charitz.dakidarts.com/features.html">
+<meta property="og:image" content="https://charitz.dakidarts.com/assets/dashboard.jpg">
+<meta name="theme-color" content="#1F7A4D">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link href="assets/docs.css" rel="stylesheet">
+<script>
+  (function () {
+    try {
+      var saved = localStorage.getItem("charitz-docs-theme");
+      var theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body>
+<a class="skip-link" href="#docsMain">Skip to content</a>
+<header class="topbar">
+  <div class="container">
+    <a class="brand" href="index.html"><img src="assets/logo-mark.svg" alt="">Charitz <span class="tag">Docs</span></a>
+    <span class="topbar-spacer"></span>
+    <div class="topbar-links">
+      <a class="topbar-link" href="features.html">Features</a>
+      <a class="topbar-link" href="content-studio.html">Studio</a>
+      <a class="topbar-link" href="installation.html">Install</a>
+    </div>
+    <button class="search-btn" type="button" data-search-open aria-label="Search documentation"><i class="bi bi-search"></i><span>Search</span><kbd>⌘K</kbd></button>
+    <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle theme"><i class="bi bi-moon-stars"></i></button>
+    <a class="btn-docs btn-line d-none d-sm-inline-flex" href="https://demo-charitz.dakidarts.com" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i> Demo</a>
+    <a class="btn-docs btn-brand" href="https://dakidarts.com" target="_blank" rel="noopener">Buy Charitz</a>
+  </div>
+</header>
+
+<main class="docs-content" id="docsMain" style="max-width:980px">
+  <span class="docs-eyebrow"><i class="bi bi-grid-fill"></i> Features</span>
+  <h1>Every surface, considered.</h1>
+  <p class="docs-lead">Charitz covers the full life of a charity platform - publishing, giving, selling, support and the back office - and every public page is editable from the CMS.</p>
+  <div class="docs-meta"><span><i class="bi bi-check2-circle"></i> v1.0.0</span><span><i class="bi bi-globe2"></i> 6 locales</span><span><i class="bi bi-shield-check"></i> License-hub ready</span></div>
+
+  <h2 id="studio">Content Studio <a class="anchor" href="#studio">#</a></h2>
+  <p>A three-pane WYSIWYG editor built for pages made of reusable sections. The left rail holds the section stack, the centre is a real iframe preview, and the right rail is generated from the block schema so a new block needs no new form.</p>
+  <figure class="shot">
+  <button type="button" data-shot="assets/studio.jpg" data-shot-alt="The Studio: drag sections, click the preview, edit the generated inspector, publish when ready." data-shot-cap="The Studio: drag sections, click the preview, edit the generated inspector, publish when ready." aria-label="Open screenshot: The Studio: drag sections, click the preview, edit the generated inspector, publish when ready.">
+    <img src="assets/studio.jpg" alt="The Studio: drag sections, click the preview, edit the generated inspector, publish when ready." loading="lazy" width="1440" height="1000">
+  </button>
+  <figcaption class="cap"><span><i class="bi bi-camera"></i>The Studio: drag sections, click the preview, edit the generated inspector, publish when ready.</span><span>studio.jpg</span></figcaption>
+</figure>
+  <div class="table-wrap"><table class="docs"><thead><tr><th>Capability</th><th>How it works</th></tr></thead><tbody><tr><td>Draft & publish</td><td>Live blocks plus a draft snapshot; publish applies the draft and stores a revision</td></tr><tr><td>Autosave</td><td>Debounced save with a visible state pill and Cmd/Ctrl+S</td></tr><tr><td>Concurrency</td><td>Version-checked saves return 409 instead of overwriting someone else</td></tr><tr><td>Locking</td><td>A 20-minute lease warns when another staff member is in the same page</td></tr><tr><td>Preview</td><td>Signed, expiring preview URLs render the draft without exposing it publicly</td></tr><tr><td>History</td><td>Every publish is restorable as a new draft</td></tr><tr><td>Presets</td><td>Save any configured section and reuse it on another page</td></tr></tbody></table></div>
+
+  <h2 id="blocks">Reusable blocks <a class="anchor" href="#blocks">#</a></h2>
+  <p>The original template's 38 sections were registered as blocks with typed fields: heroes, stat bands, story splits, feature grids, cause/post/product/project/service grids, donate forms, FAQs, timelines, galleries, legal bodies, cart and checkout layouts. Grid blocks can pull live data from the database instead of a hand-picked list.</p>
+  <figure class="shot">
+  <button type="button" data-shot="assets/pages.jpg" data-shot-alt="Pages: every public page, its path, kind, status and draft state, with a direct route into the Studio." data-shot-cap="Pages: every public page, its path, kind, status and draft state, with a direct route into the Studio." aria-label="Open screenshot: Pages: every public page, its path, kind, status and draft state, with a direct route into the Studio.">
+    <img src="assets/pages.jpg" alt="Pages: every public page, its path, kind, status and draft state, with a direct route into the Studio." loading="lazy" width="1440" height="1000">
+  </button>
+  <figcaption class="cap"><span><i class="bi bi-camera"></i>Pages: every public page, its path, kind, status and draft state, with a direct route into the Studio.</span><span>pages.jpg</span></figcaption>
+</figure>
+
+  <h2 id="brand">Dynamic branding and theming <a class="anchor" href="#brand">#</a></h2>
+  <p>Nothing identifying the site is hardcoded. The site name, tagline, legal name, logo, mark, favicon, OG image, email, phone, address, support hours, registration numbers, social profiles, currency, locale, timezone and SEO defaults are settings. The theme editor stores separate light and dark token sets, fonts, radius, base size and custom CSS.</p>
+  <div class="shot-grid"><figure class="shot">
+  <button type="button" data-shot="assets/settings-theme.jpg" data-shot-alt="Theme settings with light/dark token JSON." data-shot-cap="Theme settings with light/dark token JSON." aria-label="Open screenshot: Theme settings with light/dark token JSON.">
+    <img src="assets/settings-theme.jpg" alt="Theme settings with light/dark token JSON." loading="lazy" width="1440" height="1000">
+  </button>
+  <figcaption class="cap"><span><i class="bi bi-camera"></i>Theme settings with light/dark token JSON.</span><span>settings-theme.jpg</span></figcaption>
+</figure><figure class="shot">
+  <button type="button" data-shot="assets/home-dark.jpg" data-shot-alt="The public site in dark mode." data-shot-cap="The public site in dark mode." aria-label="Open screenshot: The public site in dark mode.">
+    <img src="assets/home-dark.jpg" alt="The public site in dark mode." loading="lazy" width="1440" height="1000">
+  </button>
+  <figcaption class="cap"><span><i class="bi bi-camera"></i>The public site in dark mode.</span><span>home-dark.jpg</span></figcaption>
+</figure></div>
+
+  <h2 id="commerce">Commerce <a class="anchor" href="#commerce">#</a></h2>
+  <p>Products with categories, tags, media, sizes, colours, stock and badges; a session or account cart; a checkout that creates an order and hands off to the payment provider; order statuses and stock decrement on payment.</p>
+  <div class="shot-grid"><figure class="shot">
+  <button type="button" data-shot="assets/shop.jpg" data-shot-alt="The shop archive." data-shot-cap="The shop archive." aria-label="Open screenshot: The shop archive.">
+    <img src="assets/shop.jpg" alt="The shop archive." loading="lazy" width="1440" height="1000">
+  </button>
+  <figcaption class="cap"><span><i class="bi bi-camera"></i>The shop archive.</span><span>shop.jpg</span></figcaption>
+</figure><figure class="shot">
+  <button type="button" data-shot="assets/products.jpg" data-shot-alt="Product records in Space." data-shot-cap="Product records in Space." aria-label="Open screenshot: Product records in Space.">
+    <img src="assets/products.jpg" alt="Product records in Space." loading="lazy" width="1440" height="1000">
+  </button>
+  <figcaption class="cap"><span><i class="bi bi-camera"></i>Product records in Space.</span><span>products.jpg</span></figcaption>
+</figure></div>
+
+  <h2 id="donations">Donations and payments <a class="anchor" href="#donations">#</a></h2>
+  <p>A donation form with presets, custom amounts, frequency, campaign targeting and anonymity; Stripe, PayPal and Flutterwave adapters; signed webhooks with deduplication, amount verification, receipts and staff notifications.</p>
+  <div class="shot-grid"><figure class="shot">
+  <button type="button" data-shot="assets/donate.jpg" data-shot-alt="The public donation page." data-shot-cap="The public donation page." aria-label="Open screenshot: The public donation page.">
+    <img src="assets/donate.jpg" alt="The public donation page." loading="lazy" width="1440" height="1000">
+  </button>
+  <figcaption class="cap"><span><i class="bi bi-camera"></i>The public donation page.</span><span>donate.jpg</span></figcaption>
+</figure><figure class="shot">
+  <button type="button" data-shot="assets/donations.jpg" data-shot-alt="Donations in Space with status and provider." data-shot-cap="Donations in Space with status and provider." aria-label="Open screenshot: Donations in Space with status and provider.">
+    <img src="assets/donations.jpg" alt="Donations in Space with status and provider." loading="lazy" width="1440" height="1000">
+  </button>
+  <figcaption class="cap"><span><i class="bi bi-camera"></i>Donations in Space with status and provider.</span><span>donations.jpg</span></figcaption>
+</figure></div>
+
+  <h2 id="email">Email studio <a class="anchor" href="#email">#</a></h2>
+  <p>Newsletter lists with double opt-in, subscribers and segments, reusable templates, campaigns with scheduling and tracking flags, a queue-and-send command, and open/click/unsubscribe endpoints. Providers include SMTP, SES, SendGrid, Mailgun, Postmark and Brevo.</p>
+  <figure class="shot">
+  <button type="button" data-shot="assets/email-studio.jpg" data-shot-alt="Email studio: provider health, delivery counters and recent campaigns." data-shot-cap="Email studio: provider health, delivery counters and recent campaigns." aria-label="Open screenshot: Email studio: provider health, delivery counters and recent campaigns.">
+    <img src="assets/email-studio.jpg" alt="Email studio: provider health, delivery counters and recent campaigns." loading="lazy" width="1440" height="1000">
+  </button>
+  <figcaption class="cap"><span><i class="bi bi-camera"></i>Email studio: provider health, delivery counters and recent campaigns.</span><span>email-studio.jpg</span></figcaption>
+</figure>
+
+  <h2 id="services">Services and hiring <a class="anchor" href="#services">#</a></h2>
+  <p>A public request intake feeds a staff workbench. Each request has a pipeline, assignee, milestones, proposals, an accepted hire that opens an engagement, and a client message thread with internal notes.</p>
+  <figure class="shot">
+  <button type="button" data-shot="assets/workspace.jpg" data-shot-alt="The service workbench: requests grouped by pipeline stage." data-shot-cap="The service workbench: requests grouped by pipeline stage." aria-label="Open screenshot: The service workbench: requests grouped by pipeline stage.">
+    <img src="assets/workspace.jpg" alt="The service workbench: requests grouped by pipeline stage." loading="lazy" width="1440" height="1000">
+  </button>
+  <figcaption class="cap"><span><i class="bi bi-camera"></i>The service workbench: requests grouped by pipeline stage.</span><span>workspace.jpg</span></figcaption>
+</figure>
+
+  <h2 id="dashboard">Dashboard and analytics <a class="anchor" href="#dashboard">#</a></h2>
+  <p>A token-driven Space console with a dashboard, analytics, generic resource surfaces (paginated, filterable, thumbnail-aware), a media library, a support inbox, staff roles, settings tabs and an audit log.</p>
+  <div class="shot-grid"><figure class="shot">
+  <button type="button" data-shot="assets/dashboard.jpg" data-shot-alt="The Space dashboard." data-shot-cap="The Space dashboard." aria-label="Open screenshot: The Space dashboard.">
+    <img src="assets/dashboard.jpg" alt="The Space dashboard." loading="lazy" width="1440" height="1000">
+  </button>
+  <figcaption class="cap"><span><i class="bi bi-camera"></i>The Space dashboard.</span><span>dashboard.jpg</span></figcaption>
+</figure><figure class="shot">
+  <button type="button" data-shot="assets/analytics.jpg" data-shot-alt="Traffic, referrers and search intent." data-shot-cap="Traffic, referrers and search intent." aria-label="Open screenshot: Traffic, referrers and search intent.">
+    <img src="assets/analytics.jpg" alt="Traffic, referrers and search intent." loading="lazy" width="1440" height="1000">
+  </button>
+  <figcaption class="cap"><span><i class="bi bi-camera"></i>Traffic, referrers and search intent.</span><span>analytics.jpg</span></figcaption>
+</figure></div>
+
+  <h2 id="media">Media library <a class="anchor" href="#media">#</a></h2>
+  <p>Upload images, documents, video and audio; folders, alt text, captions, credits, checksums, dimensions and automatic WebP thumb/preview/micro renditions. Local storage by default; S3 with CloudFront when configured.</p>
+  <figure class="shot">
+  <button type="button" data-shot="assets/media.jpg" data-shot-alt="Media library with renditions, types and copyable URLs." data-shot-cap="Media library with renditions, types and copyable URLs." aria-label="Open screenshot: Media library with renditions, types and copyable URLs.">
+    <img src="assets/media.jpg" alt="Media library with renditions, types and copyable URLs." loading="lazy" width="1440" height="1000">
+  </button>
+  <figcaption class="cap"><span><i class="bi bi-camera"></i>Media library with renditions, types and copyable URLs.</span><span>media.jpg</span></figcaption>
+</figure>
+
+  <h2 id="support">Support and contact <a class="anchor" href="#support">#</a></h2>
+  <p>Public contact messages become tickets with SLA due dates, a contact inbox, threaded messages and an assignment workflow. Staff get notifications for every new request.</p>
+  <figure class="shot">
+  <button type="button" data-shot="assets/support.jpg" data-shot-alt="Support inbox: ticket health and the contact message stream." data-shot-cap="Support inbox: ticket health and the contact message stream." aria-label="Open screenshot: Support inbox: ticket health and the contact message stream.">
+    <img src="assets/support.jpg" alt="Support inbox: ticket health and the contact message stream." loading="lazy" width="1440" height="1000">
+  </button>
+  <figcaption class="cap"><span><i class="bi bi-camera"></i>Support inbox: ticket health and the contact message stream.</span><span>support.jpg</span></figcaption>
+</figure>
+
+  <h2 id="i18n">Languages <a class="anchor" href="#i18n">#</a></h2>
+  <p>English, French, Spanish, German, Portuguese and Arabic ship with hand-written translations. Arabic switches the whole document to RTL. Content can carry per-language overrides.</p>
+
+  <h2 id="security">Security and operations <a class="anchor" href="#security">#</a></h2>
+  <ul class="check-list"><li><i class="bi bi-check-circle-fill"></i><span>Encrypted provider secrets at rest (Fernet)</span></li><li><i class="bi bi-check-circle-fill"></i><span>Signed webhook verification and replay deduplication</span></li><li><i class="bi bi-check-circle-fill"></i><span>CSRF on every dashboard write; rate-limited public forms and honeypots</span></li><li><i class="bi bi-check-circle-fill"></i><span>Role-based staff access and an audit log</span></li><li><i class="bi bi-check-circle-fill"></i><span>Health endpoint, structured deploy scripts, systemd and nginx references</span></li><li><i class="bi bi-check-circle-fill"></i><span>Demo distribution is read-only; Dakid Arts edition enforces the license hub</span></li></ul>
+</main><footer class="docs-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/logo-mark.svg" alt="">Charitz</a>
+        <p style="font-size:.8rem;color:var(--muted);max-width:34ch;margin-top:10px">A donor-first charity platform: dynamic brand, block CMS, commerce, donations and email - built to be owned.</p>
+        <p style="font-size:.72rem;color:var(--muted)">Docs v1.0.0 · English</p>
+      </div>
+      <div><h4>Product</h4><a href="features.html">Features</a><a href="content-studio.html">Content Studio</a><a href="blocks.html">Blocks</a><a href="dashboard.html">Dashboard</a></div>
+      <div><h4>Set up</h4><a href="installation.html">Installation</a><a href="configuration.html">Configuration</a><a href="deployment.html">Deployment</a><a href="i18n.html">Languages</a></div>
+      <div><h4>More</h4><a href="licensing.html">Licensing</a><a href="distribution.html">Distributions</a><a href="testing.html">Testing</a><a href="https://demo-charitz.dakidarts.com" target="_blank" rel="noopener">Live demo</a></div>
+    </div>
+    <div class="footer-bottom"><span>&copy; 2026 Dakid Arts. Charitz is a Dakid Arts product.</span><span>Documentation for buyers · <a href="https://charitz.dakidarts.com">charitz.dakidarts.com</a></span></div>
+  </div>
+</footer><div class="search-modal" id="searchModal" hidden role="dialog" aria-modal="true" aria-label="Search documentation">
+  <div class="search-panel">
+    <div class="search-input-wrap"><i class="bi bi-search"></i><input id="searchInput" type="search" placeholder="Search the documentation..." autocomplete="off" aria-label="Search"><button class="icon-btn" type="button" data-search-close aria-label="Close"><i class="bi bi-x-lg"></i></button></div>
+    <div class="search-results" id="searchResults"></div>
+    <div class="search-foot"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate</span><span><kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+  </div>
+</div><div class="lightbox" id="shotLightbox" hidden role="dialog" aria-modal="true" aria-label="Screenshot preview">
+  <button class="lightbox-close" type="button" data-lightbox-close aria-label="Close preview"><i class="bi bi-x-lg"></i></button>
+  <img id="shotLightboxImg" src="" alt="">
+  <div class="lightbox-cap" id="shotLightboxCap"></div>
+</div><script src="assets/docs.js"></script>
+</body>
+</html>

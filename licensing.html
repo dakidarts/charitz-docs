@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Licensing - Charitz</title>
+<meta name="description" content="How the Dakid Arts license hub is enforced, offline grace, activation and moving a license.">
+<link rel="canonical" href="https://charitz.dakidarts.com/licensing.html">
+<meta property="og:title" content="Licensing - Charitz">
+<meta property="og:description" content="How the Dakid Arts license hub is enforced, offline grace, activation and moving a license.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://charitz.dakidarts.com/licensing.html">
+<meta property="og:image" content="https://charitz.dakidarts.com/assets/dashboard.jpg">
+<meta name="theme-color" content="#1F7A4D">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link href="assets/docs.css" rel="stylesheet">
+<script>
+  (function () {
+    try {
+      var saved = localStorage.getItem("charitz-docs-theme");
+      var theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body>
+<a class="skip-link" href="#docsMain">Skip to content</a>
+<header class="topbar">
+  <div class="container">
+    <a class="brand" href="index.html"><img src="assets/logo-mark.svg" alt="">Charitz <span class="tag">Docs</span></a>
+    <span class="topbar-spacer"></span>
+    <div class="topbar-links">
+      <a class="topbar-link" href="features.html">Features</a>
+      <a class="topbar-link" href="content-studio.html">Studio</a>
+      <a class="topbar-link" href="installation.html">Install</a>
+    </div>
+    <button class="search-btn" type="button" data-search-open aria-label="Search documentation"><i class="bi bi-search"></i><span>Search</span><kbd>⌘K</kbd></button>
+    <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle theme"><i class="bi bi-moon-stars"></i></button>
+    <a class="btn-docs btn-line d-none d-sm-inline-flex" href="https://demo-charitz.dakidarts.com" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i> Demo</a>
+    <a class="btn-docs btn-brand" href="https://dakidarts.com" target="_blank" rel="noopener">Buy Charitz</a>
+  </div>
+</header>
+<div class="docs-shell">
+  <aside class="docs-sidebar" id="docsSidebar">
+  <div class="side-group"><div class="side-title">Start here</div><a class="side-link " href="index.html">Overview</a><a class="side-link " href="features.html">Features</a><a class="side-link " href="installation.html">Installation</a><a class="side-link " href="configuration.html">Configuration</a></div><div class="side-group"><div class="side-title">Build</div><a class="side-link " href="content-studio.html">Content Studio</a><a class="side-link " href="blocks.html">Blocks</a><a class="side-link " href="dashboard.html">Dashboard</a><a class="side-link " href="commerce.html">Commerce</a><a class="side-link " href="donations.html">Donations</a><a class="side-link " href="email-studio.html">Email studio</a><a class="side-link " href="services.html">Services</a></div><div class="side-group"><div class="side-title">Operate</div><a class="side-link " href="i18n.html">Languages</a><a class="side-link " href="deployment.html">Deployment</a><a class="side-link active" href="licensing.html">Licensing</a><a class="side-link " href="distribution.html">Distributions</a><a class="side-link " href="testing.html">Testing</a></div><div class="side-group"><div class="side-title">Reference</div><a class="side-link " href="reference.html">Reference</a></div>
+  <div class="side-card">
+    <div class="edition">Buyer documentation</div>
+    <div class="version">Charitz v1.0.0</div>
+    <p>Everything you need to run, brand and extend your own charity platform.</p>
+    <a class="btn-docs btn-brand" style="width:100%" href="https://demo-charitz.dakidarts.com" target="_blank" rel="noopener">Open the demo</a>
+  </div>
+</aside>
+  <div class="docs-main"><main class="docs-content" id="docsMain">
+<span class="docs-eyebrow"><i class="bi bi-key"></i> Operate</span>
+<h1>Licensing</h1>
+<p class="docs-lead">The Dakid Arts edition enforces the license hub. Codester and demo editions do not.</p>
+
+<h2 id="editions">Editions</h2>
+<div class="table-wrap"><table class="docs"><thead><tr><th>Edition</th><th>Enforcement</th><th>Where it comes from</th></tr></thead><tbody><tr><td>Dakid Arts</td><td>Yes - license hub</td><td>dakidarts.com</td></tr><tr><td>Codester</td><td>No - marketplace license</td><td>Codester</td></tr><tr><td>Demo</td><td>No - read-only preview</td><td>Deployed by Dakid Arts</td></tr></tbody></table></div>
+
+<h2 id="activate">Activate</h2>
+<div class="steps"><div class="step"><span class="step-num"></span><div><h4>Buy</h4><p>Purchase Charitz on dakidarts.com and copy your key (DK-CHZ-…).</p></div></div><div class="step"><span class="step-num"></span><div><h4>Sign in</h4><p>Open <code>/space/license/</code> as a staff user.</p></div></div><div class="step"><span class="step-num"></span><div><h4>Paste the key</h4><p>The client calls the hub with your installation id, domain, environment and version.</p></div></div><div class="step"><span class="step-num"></span><div><h4>Verify</h4><p>The returned <code>dklh1</code> certificate is Ed25519-verified before any entitlement is trusted.</p></div></div><div class="step"><span class="step-num"></span><div><h4>Keep it fresh</h4><p>Run <code>python manage.py check_license --heartbeat</code> from cron.</p></div></div></div>
+
+<h2 id="enforcement">What enforcement does</h2>
+<ul><li>Reads stay open, so the site keeps serving and the owner can reach the login and license pages.</li>
+<li><code>/space/*</code> redirects to <code>/space/license/</code> until a valid license exists.</li>
+<li>Unsafe writes elsewhere return <strong>402</strong> - a branded page for browsers, JSON for API clients.</li>
+<li>Allowlisted: license, login/logout, i18n, static, media and health paths.</li>
+<li>Validity = active status, not expired, and last successful validation within the 24-hour lease plus the configured offline grace.</li></ul>
+
+<h2 id="leases">Leases and offline grace</h2>
+<p>The hub issues a short lease and a longer offline grace window. If the hub is unreachable the site keeps running reads during grace; writes resume after a successful validation. The status is always visible in Space → Licensing.</p>
+
+<h2 id="moving">Moving a license</h2>
+<p>Deactivate this installation from the license page before activating the same key on another domain. The hub tracks activations per installation and environment.</p>
+
+<h2 id="support">Support</h2>
+<p>License logs (action, result, timestamp) are kept in Space → Licensing. Include the masked key and installation id when you contact support.</p>
+</main></div>
+</div><footer class="docs-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/logo-mark.svg" alt="">Charitz</a>
+        <p style="font-size:.8rem;color:var(--muted);max-width:34ch;margin-top:10px">A donor-first charity platform: dynamic brand, block CMS, commerce, donations and email - built to be owned.</p>
+        <p style="font-size:.72rem;color:var(--muted)">Docs v1.0.0 · English</p>
+      </div>
+      <div><h4>Product</h4><a href="features.html">Features</a><a href="content-studio.html">Content Studio</a><a href="blocks.html">Blocks</a><a href="dashboard.html">Dashboard</a></div>
+      <div><h4>Set up</h4><a href="installation.html">Installation</a><a href="configuration.html">Configuration</a><a href="deployment.html">Deployment</a><a href="i18n.html">Languages</a></div>
+      <div><h4>More</h4><a href="licensing.html">Licensing</a><a href="distribution.html">Distributions</a><a href="testing.html">Testing</a><a href="https://demo-charitz.dakidarts.com" target="_blank" rel="noopener">Live demo</a></div>
+    </div>
+    <div class="footer-bottom"><span>&copy; 2026 Dakid Arts. Charitz is a Dakid Arts product.</span><span>Documentation for buyers · <a href="https://charitz.dakidarts.com">charitz.dakidarts.com</a></span></div>
+  </div>
+</footer><div class="search-modal" id="searchModal" hidden role="dialog" aria-modal="true" aria-label="Search documentation">
+  <div class="search-panel">
+    <div class="search-input-wrap"><i class="bi bi-search"></i><input id="searchInput" type="search" placeholder="Search the documentation..." autocomplete="off" aria-label="Search"><button class="icon-btn" type="button" data-search-close aria-label="Close"><i class="bi bi-x-lg"></i></button></div>
+    <div class="search-results" id="searchResults"></div>
+    <div class="search-foot"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate</span><span><kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+  </div>
+</div><div class="lightbox" id="shotLightbox" hidden role="dialog" aria-modal="true" aria-label="Screenshot preview">
+  <button class="lightbox-close" type="button" data-lightbox-close aria-label="Close preview"><i class="bi bi-x-lg"></i></button>
+  <img id="shotLightboxImg" src="" alt="">
+  <div class="lightbox-cap" id="shotLightboxCap"></div>
+</div><script src="assets/docs.js"></script>
+</body>
+</html>

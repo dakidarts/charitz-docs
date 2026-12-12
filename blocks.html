@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blocks - Charitz</title>
+<meta name="description" content="The registered block library, field types, dynamic sources and how to add your own section.">
+<link rel="canonical" href="https://charitz.dakidarts.com/blocks.html">
+<meta property="og:title" content="Blocks - Charitz">
+<meta property="og:description" content="The registered block library, field types, dynamic sources and how to add your own section.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://charitz.dakidarts.com/blocks.html">
+<meta property="og:image" content="https://charitz.dakidarts.com/assets/dashboard.jpg">
+<meta name="theme-color" content="#1F7A4D">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link href="assets/docs.css" rel="stylesheet">
+<script>
+  (function () {
+    try {
+      var saved = localStorage.getItem("charitz-docs-theme");
+      var theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body>
+<a class="skip-link" href="#docsMain">Skip to content</a>
+<header class="topbar">
+  <div class="container">
+    <a class="brand" href="index.html"><img src="assets/logo-mark.svg" alt="">Charitz <span class="tag">Docs</span></a>
+    <span class="topbar-spacer"></span>
+    <div class="topbar-links">
+      <a class="topbar-link" href="features.html">Features</a>
+      <a class="topbar-link" href="content-studio.html">Studio</a>
+      <a class="topbar-link" href="installation.html">Install</a>
+    </div>
+    <button class="search-btn" type="button" data-search-open aria-label="Search documentation"><i class="bi bi-search"></i><span>Search</span><kbd>⌘K</kbd></button>
+    <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle theme"><i class="bi bi-moon-stars"></i></button>
+    <a class="btn-docs btn-line d-none d-sm-inline-flex" href="https://demo-charitz.dakidarts.com" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i> Demo</a>
+    <a class="btn-docs btn-brand" href="https://dakidarts.com" target="_blank" rel="noopener">Buy Charitz</a>
+  </div>
+</header>
+<div class="docs-shell">
+  <aside class="docs-sidebar" id="docsSidebar">
+  <div class="side-group"><div class="side-title">Start here</div><a class="side-link " href="index.html">Overview</a><a class="side-link " href="features.html">Features</a><a class="side-link " href="installation.html">Installation</a><a class="side-link " href="configuration.html">Configuration</a></div><div class="side-group"><div class="side-title">Build</div><a class="side-link " href="content-studio.html">Content Studio</a><a class="side-link active" href="blocks.html">Blocks</a><a class="side-link " href="dashboard.html">Dashboard</a><a class="side-link " href="commerce.html">Commerce</a><a class="side-link " href="donations.html">Donations</a><a class="side-link " href="email-studio.html">Email studio</a><a class="side-link " href="services.html">Services</a></div><div class="side-group"><div class="side-title">Operate</div><a class="side-link " href="i18n.html">Languages</a><a class="side-link " href="deployment.html">Deployment</a><a class="side-link " href="licensing.html">Licensing</a><a class="side-link " href="distribution.html">Distributions</a><a class="side-link " href="testing.html">Testing</a></div><div class="side-group"><div class="side-title">Reference</div><a class="side-link " href="reference.html">Reference</a></div>
+  <div class="side-card">
+    <div class="edition">Buyer documentation</div>
+    <div class="version">Charitz v1.0.0</div>
+    <p>Everything you need to run, brand and extend your own charity platform.</p>
+    <a class="btn-docs btn-brand" style="width:100%" href="https://demo-charitz.dakidarts.com" target="_blank" rel="noopener">Open the demo</a>
+  </div>
+</aside>
+  <div class="docs-main"><main class="docs-content" id="docsMain">
+<span class="docs-eyebrow"><i class="bi bi-puzzle"></i> Build</span>
+<h1>Blocks</h1>
+<p class="docs-lead">A block is a reusable page section with typed fields. The same registry drives the editor, defaults, rendering and documentation.</p>
+
+<h2 id="anatomy">Anatomy</h2>
+<pre><code>templates/blocks/charitz/blog-grid.html   markup (Mustache subset)
+apps/cms/blocks/library.py                registered fields + defaults
+apps/cms/blocks/registry.py               Field / BlockDefinition / registry
+apps/cms/mustache.py                      each / if / partials / @index</code></pre>
+<p>Every block starts with a field comment, and the renderer supports <code>{{field}}</code>, <code>{{#each list}}</code>, <code>{{#if value}}</code>, <code>{{> widget}}</code>, <code>{{@index}}</code> and <code>{{@first}}</code>.</p>
+
+<h2 id="categories">What ships</h2>
+<div class="table-wrap"><table class="docs"><thead><tr><th>Category</th><th>Blocks</th></tr></thead><tbody><tr><td>Hero</td><td>Home hero, page hero, taxonomy header</td></tr><tr><td>Content</td><td>Feature grid, journal grid, featured post, post hero/body/sidebar, related posts, financial stats, reports</td></tr><tr><td>Story</td><td>Story split, split feature, timeline</td></tr><tr><td>People</td><td>Team grid, testimonials, volunteer roles</td></tr><tr><td>Commerce</td><td>Causes grid, products grid, projects grid, services grid, product detail, cart, checkout</td></tr><tr><td>Donation</td><td>Donate form, allocation</td></tr><tr><td>Media</td><td>Gallery</td></tr><tr><td>Utility</td><td>CTA, join band, FAQ accordion, rich text, newsletter, legal body</td></tr><tr><td>Contact</td><td>Contact split</td></tr></tbody></table></div>
+
+<h2 id="field-types">Field types</h2>
+<p><code>text</code>, <code>textarea</code>, <code>richtext</code>, <code>number</code>, <code>boolean</code>, <code>select</code>, <code>color</code>, <code>image</code>, <code>url</code>, <code>date</code>, <code>repeater</code>, <code>object</code>, <code>page</code>, <code>post</code>, <code>product</code>, <code>cause</code>, <code>service</code>, <code>project</code>, <code>media</code>.</p>
+
+<h2 id="dynamic">Dynamic sources</h2>
+<p>Grid blocks can pull live records instead of a manual list. Each model exposes <code>as_card()</code> so seeded and live data render identically.</p>
+<div class="table-wrap"><table class="docs"><thead><tr><th>Block</th><th>Sources</th></tr></thead><tbody><tr><td>Journal grid / related posts</td><td>latest, featured, category, tag, related</td></tr><tr><td>Products grid</td><td>latest, featured, category, tag</td></tr><tr><td>Causes grid</td><td>active, featured, urgent</td></tr><tr><td>Services / projects</td><td>active, completed, featured</td></tr><tr><td>Team grid</td><td>active members</td></tr><tr><td>Featured post</td><td>latest, featured</td></tr></tbody></table></div>
+
+<h2 id="adding">Adding your own block</h2>
+<div class="steps"><div class="step"><span class="step-num"></span><div><h4>Write the template</h4><p>Create <code>templates/blocks/charitz/&lt;slug&gt;.html</code> and start it with a field comment.</p></div></div><div class="step"><span class="step-num"></span><div><h4>Register it</h4><p>Add a <code>BlockDefinition</code> in <code>library.py</code> with typed <code>Field</code>s and defaults.</p></div></div><div class="step"><span class="step-num"></span><div><h4>Resolve dynamic data</h4><p>If it lists records, add a branch to <code>renderer.dynamic_items</code> and a source field.</p></div></div><div class="step"><span class="step-num"></span><div><h4>Test it</h4><p>Add a schema test and a render assertion in <code>tests/test_cms.py</code>.</p></div></div><div class="step"><span class="step-num"></span><div><h4>Use it</h4><p>It appears automatically in Studio, presets and the page library.</p></div></div></div>
+<figure class="shot">
+  <button type="button" data-shot="assets/pages.jpg" data-shot-alt="Pages in Space - each page is a stack of these blocks." data-shot-cap="Pages in Space - each page is a stack of these blocks." aria-label="Open screenshot: Pages in Space - each page is a stack of these blocks.">
+    <img src="assets/pages.jpg" alt="Pages in Space - each page is a stack of these blocks." loading="lazy" width="1440" height="1000">
+  </button>
+  <figcaption class="cap"><span><i class="bi bi-camera"></i>Pages in Space - each page is a stack of these blocks.</span><span>pages.jpg</span></figcaption>
+</figure>
+</main></div>
+</div><footer class="docs-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/logo-mark.svg" alt="">Charitz</a>
+        <p style="font-size:.8rem;color:var(--muted);max-width:34ch;margin-top:10px">A donor-first charity platform: dynamic brand, block CMS, commerce, donations and email - built to be owned.</p>
+        <p style="font-size:.72rem;color:var(--muted)">Docs v1.0.0 · English</p>
+      </div>
+      <div><h4>Product</h4><a href="features.html">Features</a><a href="content-studio.html">Content Studio</a><a href="blocks.html">Blocks</a><a href="dashboard.html">Dashboard</a></div>
+      <div><h4>Set up</h4><a href="installation.html">Installation</a><a href="configuration.html">Configuration</a><a href="deployment.html">Deployment</a><a href="i18n.html">Languages</a></div>
+      <div><h4>More</h4><a href="licensing.html">Licensing</a><a href="distribution.html">Distributions</a><a href="testing.html">Testing</a><a href="https://demo-charitz.dakidarts.com" target="_blank" rel="noopener">Live demo</a></div>
+    </div>
+    <div class="footer-bottom"><span>&copy; 2026 Dakid Arts. Charitz is a Dakid Arts product.</span><span>Documentation for buyers · <a href="https://charitz.dakidarts.com">charitz.dakidarts.com</a></span></div>
+  </div>
+</footer><div class="search-modal" id="searchModal" hidden role="dialog" aria-modal="true" aria-label="Search documentation">
+  <div class="search-panel">
+    <div class="search-input-wrap"><i class="bi bi-search"></i><input id="searchInput" type="search" placeholder="Search the documentation..." autocomplete="off" aria-label="Search"><button class="icon-btn" type="button" data-search-close aria-label="Close"><i class="bi bi-x-lg"></i></button></div>
+    <div class="search-results" id="searchResults"></div>
+    <div class="search-foot"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate</span><span><kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
+  </div>
+</div><div class="lightbox" id="shotLightbox" hidden role="dialog" aria-modal="true" aria-label="Screenshot preview">
+  <button class="lightbox-close" type="button" data-lightbox-close aria-label="Close preview"><i class="bi bi-x-lg"></i></button>
+  <img id="shotLightboxImg" src="" alt="">
+  <div class="lightbox-cap" id="shotLightboxCap"></div>
+</div><script src="assets/docs.js"></script>
+</body>
+</html>
