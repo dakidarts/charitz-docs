@@ -6,14 +6,14 @@
       "hash": "3ac6b99b6d512b538595289ec7d6fbb9b7e88504249dbec12a209923d80a0d76"
     },
     "cause": {
-      "captured_at": "2026-12-12T19:02:26+00:00",
+      "captured_at": "2026-12-13T03:39:12+00:00",
       "file": "cause.jpg",
-      "hash": "50825a6a76bead860b68b136ccfa1427cf341f6fd04540a53789677e309a689c"
+      "hash": "c8f6058075b6505ade67ed7e5ee53820b00f84b8e95a5d124e7e33a5dcf27e8c"
     },
     "contact": {
-      "captured_at": "2026-12-12T19:02:26+00:00",
+      "captured_at": "2026-12-13T03:39:12+00:00",
       "file": "contact.jpg",
-      "hash": "275d6fdbd32767fa38ae39488d68dbe752c6d85475ca5a4894e358fddc58e563"
+      "hash": "e84d0e65c0401051781c7ef467e6a8af25a3621fe7278211889c248aa2d9ff31"
     },
     "dashboard": {
       "captured_at": "2026-12-12T19:02:26+00:00",
@@ -26,9 +26,9 @@
       "hash": "1fdc3cb031c960f73e29f9078a85cf502c2133b58e25c553ae45225ba8a1f8aa"
     },
     "donate": {
-      "captured_at": "2026-12-12T19:02:26+00:00",
+      "captured_at": "2026-12-13T03:39:12+00:00",
       "file": "donate.jpg",
-      "hash": "cca02ae7e1539a812fbfdc4f2719d68a570f4d22dab254661600f048cf29354c"
+      "hash": "f583e2c26f5d3399e4d1089006cb7cc4f85f6a6ec5c72ebbe8e8f874bf29b82e"
     },
     "donations": {
       "captured_at": "2026-12-12T19:02:26+00:00",
@@ -41,19 +41,19 @@
       "hash": "f1c5c96ddba4cd4a490c1603248f19d41834fd5613a976142ea8dd2fa9a24382"
     },
     "home": {
-      "captured_at": "2026-12-12T19:02:26+00:00",
+      "captured_at": "2026-12-13T03:39:12+00:00",
       "file": "home.jpg",
-      "hash": "107fc382e3bd8d0c0baf0cc2229fc57b2f90f3e494a0a1ea0183787a62b379dd"
+      "hash": "2117c618775a9c6f484bfc642f7d90d2b5e69e55f7e71dd9d695aebe41f5b4cc"
     },
     "home-dark": {
-      "captured_at": "2026-12-12T19:02:26+00:00",
+      "captured_at": "2026-12-13T03:39:12+00:00",
       "file": "home-dark.jpg",
-      "hash": "107fc382e3bd8d0c0baf0cc2229fc57b2f90f3e494a0a1ea0183787a62b379dd"
+      "hash": "2117c618775a9c6f484bfc642f7d90d2b5e69e55f7e71dd9d695aebe41f5b4cc"
     },
     "journal": {
-      "captured_at": "2026-12-12T19:02:26+00:00",
+      "captured_at": "2026-12-13T03:39:12+00:00",
       "file": "journal.jpg",
-      "hash": "1cc3a22810726c65d3b270f043161d57fb6ee449c066e0c8d422a1e1b6dbbb62"
+      "hash": "8ce4831ad727234b42cf3e7ddcca7f7c2f38f85bb6083889af5a721f3b2c9b42"
     },
     "media": {
       "captured_at": "2026-12-12T19:02:26+00:00",
@@ -71,9 +71,9 @@
       "hash": "3a511633ce721f86269606a72f8c7a1329442a782e2c8748d8cdc9e54683bf97"
     },
     "services": {
-      "captured_at": "2026-12-12T19:02:26+00:00",
+      "captured_at": "2026-12-13T03:39:12+00:00",
       "file": "services.jpg",
-      "hash": "00cd12f1c2bb790b053a13e7acb2fed25e0d266f21aaf38b25ecf1f1bc1f3416"
+      "hash": "a0f179b54158e3e61370b89991bbbf183d30598eb1b0a965b9c26b31cd0956b5"
     },
     "settings-payments": {
       "captured_at": "2026-12-12T19:02:26+00:00",
@@ -86,9 +86,9 @@
       "hash": "656723b3a2342e42efc6fd93f6d5f24ad9d3f85e150a18a9b08ce41a43d7827a"
     },
     "shop": {
-      "captured_at": "2026-12-12T19:02:26+00:00",
+      "captured_at": "2026-12-13T03:39:12+00:00",
       "file": "shop.jpg",
-      "hash": "29abc2e7b675e5cfc8f41544af38af3713d057d01d2b991f7dc322c80cc4a317"
+      "hash": "32eb75069ccdd69bf72284528fc71264f36baf3946a82914208e7cfff87c6702"
     },
     "studio": {
       "captured_at": "2026-12-12T19:02:26+00:00",
@@ -106,5 +106,5 @@
       "hash": "6d0f973d4ee06dd4f4230272cca60cf65048829190e0ffcb4e6f177c96280f1c"
     }
   },
-  "updated_at": "2026-12-12T19:02:26+00:00"
+  "updated_at": "2026-12-13T03:39:12+00:00"
 }
