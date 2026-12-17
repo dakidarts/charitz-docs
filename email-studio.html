@@ -67,7 +67,28 @@
 </figure>
 
 <h2 id="models">Models</h2>
-<div class="table-wrap"><table class="docs"><thead><tr><th>Model</th><th>Purpose</th></tr></thead><tbody><tr><td>NewsletterList</td><td>A mailing list with optional double opt-in</td></tr><tr><td>Subscriber</td><td>Unique email, status, locale, lists, UUID unsubscribe token</td></tr><tr><td>Segment</td><td>Named JSON rules on top of a list</td></tr><tr><td>EmailProvider</td><td>SMTP or SES/SendGrid/Mailgun/Postmark/Brevo credentials</td></tr><tr><td>EmailTemplate</td><td>Reusable subject + HTML/text</td></tr><tr><td>EmailCampaign</td><td>Template, list, segment, provider, schedule, tracking flags, stats</td></tr><tr><td>EmailSend</td><td>One recipient with a UUID tracking token and delivery state</td></tr><tr><td>EmailEvent</td><td>Open, click, bounce, unsubscribe, complaint</td></tr></tbody></table></div>
+<div class="table-wrap"><table class="docs"><thead><tr><th>Model</th><th>Purpose</th></tr></thead><tbody><tr><td>NewsletterList</td><td>A mailing list with optional double opt-in</td></tr><tr><td>Subscriber</td><td>Unique email, status, locale, lists, UUID unsubscribe token</td></tr><tr><td>Segment</td><td>Named JSON rules on top of a list</td></tr><tr><td>EmailProvider</td><td>SMTP or SES/SendGrid/Mailgun/Postmark/Brevo credentials</td></tr><tr><td>EmailTemplate</td><td>Block design with kind, key, status and an optional transactional override</td></tr><tr><td>EmailCampaign</td><td>Template, list, segment, provider, schedule, tracking flags, stats</td></tr><tr><td>EmailSend</td><td>One recipient with a UUID tracking token and delivery state</td></tr><tr><td>EmailEvent</td><td>Open, click, bounce, unsubscribe, complaint</td></tr></tbody></table></div>
+
+<h2 id="editor">The rich email editor</h2>
+<p>Space → Email studio → Templates opens the gallery: every template card is a real render of the email, scaled to fit. Open one and you get the same three-pane editor as the Content Studio - layers on the left, a live email preview in the middle and a schema-driven inspector on the right. The library covers headings, rich text, images picked from the media library, buttons, heroes, stats, quotes, two columns, cards, donation calls to action, products, events, video posters, coupons, social links and footers.</p>
+<div class="shot-grid"><figure class="shot">
+  <button type="button" data-shot="assets/email-templates.jpg" data-shot-alt="Email templates: each card renders the real email." data-shot-cap="Email templates: each card renders the real email." aria-label="Open screenshot: Email templates: each card renders the real email.">
+    <img src="assets/email-templates.jpg" alt="Email templates: each card renders the real email." loading="lazy" width="1440" height="1000">
+  </button>
+  <figcaption class="cap"><span><i class="bi bi-camera"></i>Email templates: each card renders the real email.</span><span>email-templates.jpg</span></figcaption>
+</figure><figure class="shot">
+  <button type="button" data-shot="assets/email-editor.jpg" data-shot-alt="The block editor with a live preview and the media picker." data-shot-cap="The block editor with a live preview and the media picker." aria-label="Open screenshot: The block editor with a live preview and the media picker.">
+    <img src="assets/email-editor.jpg" alt="The block editor with a live preview and the media picker." loading="lazy" width="1440" height="1000">
+  </button>
+  <figcaption class="cap"><span><i class="bi bi-camera"></i>The block editor with a live preview and the media picker.</span><span>email-editor.jpg</span></figcaption>
+</figure></div>
+<p>Images are chosen from (or uploaded to) the media library, so one file serves the site, the emails and the banners. Richtext is sanitised with an allow-list on save; unknown block types and out-of-range values are dropped rather than stored.</p>
+
+<h2 id="transactional">Transactional and notification emails</h2>
+<p>Every built-in email is editable in the same editor: donation receipts, order receipts and shipping updates, invoice paid, failed monthly gifts, abandoned baskets, service proposals, agreements and invoices, staff invitations, support replies and satisfaction surveys, volunteer updates, newsletter confirmation, notification emails and digests, and the password reset. Each template has a <strong>key</strong> that matches the code that sends it, plus a <strong>Use as the transactional override</strong> flag. A published template with the flag on replaces the built-in text at send time; a draft never does. The sending helper falls back to the original text when no override exists, so nothing breaks before the starter set is installed.</p>
+<pre><code># create the starter set (existing templates are never overwritten)
+python manage.py seed_email_templates</code></pre>
+<p>Built-in keys include <code>donation_receipt</code>, <code>order_receipt</code>, <code>order_shipped</code>, <code>invoice_paid</code>, <code>subscription_payment_failed</code>, <code>abandoned_cart</code>, <code>service_proposal</code>, <code>ticket_reply</code>, <code>notification_digest</code> and <code>password_reset</code> - the editor's key field lists all of them.</p>
 
 <h2 id="sending">Sending a campaign</h2>
 <pre><code># create/queue recipients, then deliver in batches

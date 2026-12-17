@@ -70,6 +70,7 @@
 <h3>Left rail</h3>
 <ul><li><strong>Sections</strong> - the ordered block stack. Drag to reorder, toggle visibility, duplicate or delete.</li>
 <li><strong>Library</strong> - every registered block, grouped by category with search, plus your saved presets.</li>
+<li><strong>Page</strong> - the page's own settings in the rail: title, path, SEO title and description, canonical URL, a social image from the media library, robots, homepage, sitemap and search toggles - with a live search-result and social-share preview.</li>
 <li><strong>Add section</strong> - switches to the library and appends the block with its defaults.</li></ul>
 <h3>Centre canvas</h3>
 <ul><li>Desktop, tablet and mobile widths.</li>
@@ -90,6 +91,16 @@
 <tr><td>History</td><td>Restore any revision as a new draft; it never destroys the live page until you publish.</td></tr>
 <tr><td>Discard</td><td>Page settings → Discard draft changes.</td></tr>
 </tbody></table>
+
+<h2 id="seo">SEO, end to end</h2>
+<p>Every page owns its search metadata and it travels with the draft: the <strong>Page</strong> tab in the left rail edits it and the preview updates as you type. On the public side the head renders the title and description (with per-language overrides), the canonical URL (your override or the page's own absolute URL), the Open Graph and Twitter tags, the social image, the robots directive and NGO structured data built from the site settings.</p>
+<figure class="shot">
+  <button type="button" data-shot="assets/studio-seo.jpg" data-shot-alt="The Page rail: canonical URL, social image and the live search/social preview." data-shot-cap="The Page rail: canonical URL, social image and the live search/social preview." aria-label="Open screenshot: The Page rail: canonical URL, social image and the live search/social preview.">
+    <img src="assets/studio-seo.jpg" alt="The Page rail: canonical URL, social image and the live search/social preview." loading="lazy" width="1440" height="1000">
+  </button>
+  <figcaption class="cap"><span><i class="bi bi-camera"></i>The Page rail: canonical URL, social image and the live search/social preview.</span><span>studio-seo.jpg</span></figcaption>
+</figure>
+<div class="table-wrap"><table class="docs"><thead><tr><th>Control</th><th>Where it lands</th></tr></thead><tbody><tr><td>SEO title / description</td><td>&lt;title&gt;, meta description, og:title, og:description, Twitter card</td></tr><tr><td>Canonical URL</td><td>&lt;link rel=canonical&gt; and og:url (empty = the page's own URL, tracking parameters stripped)</td></tr><tr><td>Social image</td><td>og:image and Twitter card image; chosen from the media library</td></tr><tr><td>Hide from search engines</td><td>meta robots noindex,nofollow</td></tr><tr><td>Include in site search / sitemap</td><td>The internal search index and sitemap.xml</td></tr></tbody></table></div>
 
 <h2 id="page-types">Page kinds</h2>
 <div class="table-wrap"><table class="docs"><thead><tr><th>Kind</th><th>Use</th></tr></thead><tbody><tr><td>home</td><td>The single homepage (path /)</td></tr><tr><td>page</td><td>Ordinary pages: about, FAQ, policies, contact</td></tr><tr><td>archive</td><td>A listing layout for a collection</td></tr><tr><td>detail</td><td>A shared layout for every item in a collection - mark it a template</td></tr><tr><td>contact</td><td>Contact page with the message form</td></tr><tr><td>legal</td><td>Policy pages with a legal body block</td></tr><tr><td>utility</td><td>404, styleguide, hidden pages</td></tr></tbody></table></div>

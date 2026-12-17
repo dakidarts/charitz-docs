@@ -80,6 +80,15 @@
 <h2 id="security">Money safety</h2>
 <ul class="check-list"><li><i class="bi bi-check-circle-fill"></i><span>Secrets are encrypted at rest with Fernet.</span></li><li><i class="bi bi-check-circle-fill"></i><span>Webhooks are stored raw, with signature validity and processing status.</span></li><li><i class="bi bi-check-circle-fill"></i><span>Duplicate event ids are no-ops.</span></li><li><i class="bi bi-check-circle-fill"></i><span>A mismatched amount is recorded as failed, never marked paid.</span></li><li><i class="bi bi-check-circle-fill"></i><span>Success pages are informational; the webhook is authoritative.</span></li><li><i class="bi bi-check-circle-fill"></i><span>Subscriptions keep the provider id and next billing date for reconciliation.</span></li></ul>
 
+<h2 id="account">The donor account</h2>
+<p><code>/account/</code> is the donor's own page: a profile photo (upload, replace or remove), a left-nav panel, their monthly gifts with cancel, donation receipts, orders, digital downloads, product licenses with per-seat sign-out, saved items and a link to security settings. It reads donations and subscriptions by user or by email, so a gift made before signing up still appears.</p>
+<figure class="shot">
+  <button type="button" data-shot="assets/account.jpg" data-shot-alt="The donor account: profile photo, left nav and every giving surface." data-shot-cap="The donor account: profile photo, left nav and every giving surface." aria-label="Open screenshot: The donor account: profile photo, left nav and every giving surface.">
+    <img src="assets/account.jpg" alt="The donor account: profile photo, left nav and every giving surface." loading="lazy" width="1440" height="1000">
+  </button>
+  <figcaption class="cap"><span><i class="bi bi-camera"></i>The donor account: profile photo, left nav and every giving surface.</span><span>account.jpg</span></figcaption>
+</figure>
+
 <h2 id="config">Configure a provider</h2>
 <p>Settings → Payments → choose a provider → set mode, public key, secret key and webhook secret. The webhook URL is shown on the same card:</p>
 <pre><code>https://your-site.example/webhooks/stripe/

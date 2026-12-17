@@ -14,7 +14,7 @@
   <img alt="Version" src="https://img.shields.io/badge/version-1.0.0-14201A?style=flat-square">
   <img alt="Django" src="https://img.shields.io/badge/Django-6.1-145C39?style=flat-square">
   <img alt="Locales" src="https://img.shields.io/badge/locales-6%20incl.%20RTL%20Arabic-2C6E8F?style=flat-square">
-  <img alt="Tests" src="https://img.shields.io/badge/tests-268%20passing-1F7A4D?style=flat-square">
+  <img alt="Tests" src="https://img.shields.io/badge/tests-351%20passing-1F7A4D?style=flat-square">
   <img alt="Editions" src="https://img.shields.io/badge/editions-dakidarts%20%C2%B7%20codester%20%C2%B7%20demo-5C6B60?style=flat-square">
 </p>
 

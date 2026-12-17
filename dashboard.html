@@ -95,6 +95,22 @@
   </button>
   <figcaption class="cap"><span><i class="bi bi-camera"></i>Media library: renditions, type, size and dimensions.</span><span>media.jpg</span></figcaption>
 </figure>
+<p>Each file has a details button that opens a right-side drawer with its telemetry - MIME type, byte size, dimensions, folder, uploader, dates, checksum, storage backend, CDN URL, renditions and every place it is used - and its actions: copy URL, copy CDN URL, open, download, edit the metadata, replace the file, sync it to the CDN and delete it.</p>
+<figure class="shot">
+  <button type="button" data-shot="assets/media-drawer.jpg" data-shot-alt="The media drawer: telemetry and actions for one file." data-shot-cap="The media drawer: telemetry and actions for one file." aria-label="Open screenshot: The media drawer: telemetry and actions for one file.">
+    <img src="assets/media-drawer.jpg" alt="The media drawer: telemetry and actions for one file." loading="lazy" width="1440" height="1000">
+  </button>
+  <figcaption class="cap"><span><i class="bi bi-camera"></i>The media drawer: telemetry and actions for one file.</span><span>media-drawer.jpg</span></figcaption>
+</figure>
+<h3>Storage and CDN</h3>
+<p>Media lives on local disk by default. When <code>AWS_STORAGE_BUCKET_NAME</code> is set, <code>MEDIA_STORAGE=cdn</code> switches uploads to S3 and URLs to your CloudFront domain (<code>AWS_CLOUDFRONT_DOMAIN</code> or <code>CDN_URL</code>). <code>CDN_ONLY=1</code> refuses to boot without both and never serves media from local disk. Local files can be pushed to the bucket at any time:</p>
+<pre><code># upload missing or changed files from MEDIA_ROOT to S3
+python manage.py sync_media_to_cdn --dry-run
+python manage.py sync_media_to_cdn
+
+# only one subtree
+python manage.py sync_media_to_cdn --prefix media/seed/</code></pre>
+<p>With CloudFront in front of the bucket, set the distribution's origin to the bucket and its default behaviour to cache <code>media/*</code>; the storage backend also sets a one-day cache header on upload.</p>
 
 <h2 id="settings">Settings</h2>
 <p>Twelve tabs cover branding, contact, social, theme, locale, features, SEO, maintenance, payments, email, sign-in and distribution. Each saves independently and is audit-friendly.</p>
